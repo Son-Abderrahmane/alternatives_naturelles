@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Espace professionnel — Demande d'échantillon | Alternatives Naturelles</title>
+    <meta
+      name="description"
+      content="Espace dédié aux professionnels CHR au Maroc (hôtels, restaurants, cafés, traiteurs) : présentation de la démarche pilote et formulaire de démonstration."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+    <div class="concept-banner" role="note">
+      <div class="container">
+        <p>
+          <strong>Espace de démonstration</strong> — Le formulaire ci-dessous
+          valide les champs localement mais n'envoie aucune donnée.
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Accueil — Alternatives Naturelles">
+          <span class="brand-mark" aria-hidden="true">AN</span>
+          <span class="brand-text">
+            <span class="brand-name">Alternatives Naturelles</span>
+            <span class="brand-tagline">Concept B2B · CHR Maroc</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          Menu
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Accueil</a></li>
+            <li><a class="nav-link" href="produit.html">Produit principal</a></li>
+            <li><a class="nav-link" href="alternatives.html">Alternatives naturelles</a></li>
+            <li><a class="nav-link" href="pro.html" aria-current="page">Espace professionnel</a></li>
+            <li><a class="nav-link" href="contact.html">À propos / Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu-principal">
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="container">
+          <span class="eyebrow">Espace B2B · Hôtels, Restaurants, Cafés &amp; Traiteurs</span>
+          <h1 id="page-title">Espace professionnel</h1>
+          <p class="lead">
+            Vous représentez un établissement CHR au Maroc ? Cet espace illustre
+            le futur parcours de demande d'échantillons lorsque les premiers
+            prototypes seront prêts à être évalués sur le terrain.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="echantillon" aria-labelledby="form-section-title">
+        <div class="container pro-layout">
+          <aside aria-label="Informations pour les professionnels">
+            <h2>Co-construire avec les métiers CHR</h2>
+            <p>
+              Avant toute production, nous souhaitons recueillir les attentes
+              des équipes de salle, baristas, chefs et responsables achats afin
+              d'ajuster le format, le conditionnement et l'usage de la cuillère
+              comestible.
+            </p>
+
+            <div class="card mb-md">
+              <div class="card__header">
+                <h3>Modalités des futurs tests</h3>
+                <span class="badge badge--validate">À valider</span>
+              </div>
+              <ul>
+                <li>Disponibilité des prototypes : <strong>À compléter</strong></li>
+                <li>Conditions tarifaires indicatives : <strong>À compléter</strong></li>
+                <li>Zones de livraison au Maroc : <strong>À compléter</strong></li>
+                <li>Établissements partenaires : <strong>À compléter</strong></li>
+              </ul>
+            </div>
+
+            <div class="notice notice--warm" role="note">
+              <strong>Mode démonstration :</strong> ce site statique ne dispose
+              d'aucun serveur. En soumettant le formulaire, vos informations ne
+              sont ni transmises ni stockées.
+            </div>
+          </aside>
+
+          <div class="form-card">
+            <h2 id="form-section-title">Demander un échantillon</h2>
+            <p class="card__meta mb-md">
+              Les champs marqués d'un astérisque (<span class="required-mark">*</span>)
+              sont obligatoires.
+            </p>
+
+            <form id="sample-form" novalidate>
+              <div class="form-grid">
+                <div class="form-grid form-grid--two">
+                  <div class="form-group">
+                    <label class="form-label" for="name">
+                      Nom complet <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      class="form-control"
+                      type="text"
+                      id="name"
+                      name="name"
+                      autocomplete="name"
+                      placeholder="Ex. Salma Benali"
+                      required
+                      aria-describedby="error-name"
+                    />
+                    <span class="field-error" id="error-name" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="establishment">
+                      Établissement <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      class="form-control"
+                      type="text"
+                      id="establishment"
+                      name="establishment"
+                      autocomplete="organization"
+                      placeholder="Ex. Café Atlas"
+                      required
+                      aria-describedby="error-establishment"
+                    />
+                    <span class="field-error" id="error-establishment" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="type">
+                    Type d'établissement <span class="required-mark" aria-hidden="true">*</span>
+                  </label>
+                  <select
+                    class="form-control"
+                    id="type"
+                    name="type"
+                    required
+                    aria-describedby="error-type"
+                  >
+                    <option value="">Sélectionnez une catégorie</option>
+                    <option value="hotel">Hôtel</option>
+                    <option value="restaurant">Restaurant</option>
+                    <option value="cafe">Café</option>
+                    <option value="traiteur">Traiteur</option>
+                    <option value="autre">Autre établissement CHR</option>
+                  </select>
+                  <span class="field-error" id="error-type" role="alert"></span>
+                </div>
+
+                <div class="form-grid form-grid--two">
+                  <div class="form-group">
+                    <label class="form-label" for="email">
+                      E-mail professionnel <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      class="form-control"
+                      type="email"
+                      id="email"
+                      name="email"
+                      autocomplete="email"
+                      placeholder="Ex. contact@etablissement.ma"
+                      required
+                      aria-describedby="error-email"
+                    />
+                    <span class="field-error" id="error-email" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="phone">
+                      Téléphone <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      class="form-control"
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      autocomplete="tel"
+                      placeholder="Ex. +212 6 00 00 00 00"
+                      required
+                      aria-describedby="phone-hint error-phone"
+                    />
+                    <span class="field-hint" id="phone-hint">Format marocain ou international (8 à 15 chiffres).</span>
+                    <span class="field-error" id="error-phone" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="message">
+                    Message <span class="required-mark" aria-hidden="true">*</span>
+                  </label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    placeholder="Précisez vos types de boissons servies, vos attentes ou vos questions sur le concept..."
+                    required
+                    aria-describedby="error-message"
+                  ></textarea>
+                  <span class="field-error" id="error-message" role="alert"></span>
+                </div>
+
+                <div>
+                  <button class="btn btn--primary" type="submit">
+                    Valider la demande (démo)
+                  </button>
+                </div>
+              </div>
+
+              <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+                tabindex="-1"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2>Alternatives Naturelles</h2>
+            <p>
+              Projet conceptuel : « Développement d'alternatives naturelles aux
+              produits conventionnels » pour les hôtels, restaurants, cafés et
+              traiteurs au Maroc.
+            </p>
+          </div>
+
+          <div>
+            <h3>Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="produit.html">Produit principal</a></li>
+              <li><a href="alternatives.html">Alternatives naturelles</a></li>
+              <li><a href="pro.html">Espace professionnel</a></li>
+              <li><a href="contact.html">À propos / Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Statut du projet</h3>
+            <p>
+              Phase : concept et étude de faisabilité. Les formulations, coûts,
+              sources et tests restent à valider ou à compléter.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Maquette statique MVP — Projet Alternatives Naturelles (Maroc).</p>
+          <p>Contenu démonstratif — Aucune donnée commerciale définitive.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alternatives naturelles — Catalogue d'étude | Alternatives Naturelles</title>
+    <meta
+      name="description"
+      content="Fiches structurées des alternatives d'origine naturelle étudiées pour remplacer le sucre blanc, le café, les boissons caféinées et les arômes ou colorants artificiels."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+    <div class="concept-banner" role="note">
+      <div class="container">
+        <p>
+          <strong>Projet au stade conceptuel</strong> — Les fiches ci-dessous
+          synthétisent des pistes à l'étude. Les coûts et sources restent à
+          compléter.
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Accueil — Alternatives Naturelles">
+          <span class="brand-mark" aria-hidden="true">AN</span>
+          <span class="brand-text">
+            <span class="brand-name">Alternatives Naturelles</span>
+            <span class="brand-tagline">Concept B2B · CHR Maroc</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          Menu
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Accueil</a></li>
+            <li><a class="nav-link" href="produit.html">Produit principal</a></li>
+            <li><a class="nav-link" href="alternatives.html" aria-current="page">Alternatives naturelles</a></li>
+            <li><a class="nav-link" href="pro.html">Espace professionnel</a></li>
+            <li><a class="nav-link" href="contact.html">À propos / Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu-principal">
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="container">
+          <span class="eyebrow">Catalogue d'exploration · Données dynamiques</span>
+          <h1 id="page-title">Alternatives naturelles étudiées</h1>
+          <p class="lead">
+            Chaque fiche présente le produit conventionnel ciblé, l'alternative
+            en cours d'étude, ses usages envisagés, ses avantages possibles, ses
+            limites et son niveau de validation actuel.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="catalog-title">
+        <div class="container">
+          <h2 id="catalog-title" class="sr-only">Fiches des alternatives</h2>
+
+          <div class="notice mb-lg" role="note">
+            <strong>Méthode de lecture :</strong> aucune donnée chiffrée ni
+            référence bibliographique n'est inventée dans cette maquette. Les
+            champs non documentés affichent explicitement
+            <em>« À compléter »</em>, et chaque hypothèse porte la mention
+            <em>« À l'étude »</em> ou <em>« À valider »</em>.
+          </div>
+
+          <div class="filter-bar" role="region" aria-label="Filtrer les alternatives">
+            <div class="filter-buttons" role="group" aria-label="Catégories d'alternatives">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">
+                Toutes
+              </button>
+              <button class="filter-btn" type="button" data-filter="sucrant" aria-pressed="false">
+                Sucrants
+              </button>
+              <button class="filter-btn" type="button" data-filter="boisson" aria-pressed="false">
+                Boissons
+              </button>
+              <button class="filter-btn" type="button" data-filter="ingredient" aria-pressed="false">
+                Arômes &amp; pigments
+              </button>
+            </div>
+            <p id="alternatives-count" class="results-count" aria-live="polite"></p>
+          </div>
+
+          <div id="alternatives-list" class="alternatives-grid"></div>
+
+          <noscript>
+            <div class="notice notice--warm">
+              JavaScript est désactivé dans votre navigateur. Activez-le pour
+              afficher les cartes générées depuis <code>js/data.js</code>.
+            </div>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2>Alternatives Naturelles</h2>
+            <p>
+              Projet conceptuel : « Développement d'alternatives naturelles aux
+              produits conventionnels » pour les hôtels, restaurants, cafés et
+              traiteurs au Maroc.
+            </p>
+          </div>
+
+          <div>
+            <h3>Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="produit.html">Produit principal</a></li>
+              <li><a href="alternatives.html">Alternatives naturelles</a></li>
+              <li><a href="pro.html">Espace professionnel</a></li>
+              <li><a href="contact.html">À propos / Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Statut du projet</h3>
+            <p>
+              Phase : concept et étude de faisabilité. Les formulations, coûts,
+              sources et tests restent à valider ou à compléter.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Maquette statique MVP — Projet Alternatives Naturelles (Maroc).</p>
+          <p>Contenu démonstratif — Aucune donnée commerciale définitive.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
